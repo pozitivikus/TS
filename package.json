@@ -1,0 +1,10 @@
+{
+  "name": "building-materials-app",
+  "version": "1.0.0",
+  "description": "Консольное приложение для оформления заявок на строительные материалы",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "MIT"
+}
